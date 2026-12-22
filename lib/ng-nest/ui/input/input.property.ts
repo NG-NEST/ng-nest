@@ -118,7 +118,7 @@ export class XInputProperty extends XFormControlFunction(X_INPUT_CONFIG_NAME) {
    * @zh_CN 输入框内边距(包含图标)。主要指输入框中的有图标的时候左右内边距
    * @en_US Enter the border between the input box (including icon).
    */
-  readonly inputIconPadding = input<string, XNumber>(this.config?.inputPadding ?? '2.15rem', {
+  readonly inputIconPadding = input<string, XNumber>(this.config?.inputIconPadding ?? '2.15rem', {
     transform: XToCssPixelValue
   });
   /**
