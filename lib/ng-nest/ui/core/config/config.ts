@@ -4,7 +4,6 @@ import type {
   XSize,
   XType,
   XEffect,
-  XNumber,
   XPositionLeftRight,
   XJustify,
   XShape,
@@ -471,7 +470,7 @@ export interface XInputConfig {
   size?: XSize;
   bordered?: boolean;
   inputPadding?: string;
-  inputIconPadding?: XNumber;
+  inputIconPadding?: string;
 }
 
 export interface XInputGroupConfig {
