@@ -645,6 +645,7 @@ export interface XSelectConfig {
   maxTagCount?: number;
   maxTagContent?: XTemplate;
   virtualScroll?: boolean;
+  outsidePointerClosed?: boolean;
 }
 
 export interface XSenderConfig {
