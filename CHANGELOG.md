@@ -1,4 +1,22 @@
-## [20.3.9](https://github.com/NG-NEST/ng-nest/compare/20.3.5...20.3.9) (2026-11-10)
+## [20.3.12](https://github.com/NG-NEST/ng-nest/compare/20.3.11...20.3.12) (2026-12-31)
+
+
+### Features
+
+* **module:select:** add outsidePointerClosed ([121d4b3](https://github.com/NG-NEST/ng-nest/commit/121d4b3b656fa1b642b50b2cdc34c5d8342aeaa8))
+
+
+
+## [20.3.11](https://github.com/NG-NEST/ng-nest/compare/20.3.10...20.3.11) (2026-12-22)
+
+
+### Bug Fixes
+
+* **module:input:** fix inputIconPadding param ([0d44249](https://github.com/NG-NEST/ng-nest/commit/0d44249f56010fad5fef2247db7f822c3c3e9f2a))
+
+
+
+## [20.3.10](https://github.com/NG-NEST/ng-nest/compare/20.3.5...20.3.10) (2026-11-10)
 
 
 ### Features
