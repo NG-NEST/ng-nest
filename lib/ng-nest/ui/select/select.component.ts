@@ -607,6 +607,7 @@ export class XSelectComponent extends XSelectProperty implements OnInit, OnChang
 
   showPortal(click = false) {
     if (this.disabledComputed() || !this.allowAgian() || this.iconSpin() || this.animating()) return;
+    if (this.portalAttached()) return;
     this.active.set(true);
     if ((this.async() && XIsObservable(this.data()) && this.nodes().length === 0) || XIsFunction(this.data())) {
       this.icon.set('fto-loader');
@@ -652,6 +653,7 @@ export class XSelectComponent extends XSelectProperty implements OnInit, OnChang
       viewContainerRef: this.viewContainerRef,
       overlayConfig: config
     });
+
     this.portal.overlayRef
       ?.outsidePointerEvents()
       .pipe(takeUntil(this.unSubject))
@@ -659,7 +661,9 @@ export class XSelectComponent extends XSelectProperty implements OnInit, OnChang
         if (!this.allowInput()) {
           this.setDisplayValue();
         }
-        this.closeSubject.next();
+        if (this.outsidePointerClosed()) {
+          this.closeSubject.next();
+        }
       });
     this.setInstance();
   }

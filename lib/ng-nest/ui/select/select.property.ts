@@ -171,6 +171,11 @@ export class XSelectProperty extends XFormControlFunction(X_SELECT_CONFIG_NAME) 
    */
   readonly portalTemp = input<TemplateRef<any>>();
   /**
+   * @zh_CN 是否启用外部点击关闭弹窗事件
+   * @en_US Wether to enable the external click to close the popup event
+   */
+  readonly outsidePointerClosed = input<boolean, XBoolean>(this.config?.outsidePointerClosed ?? true, { transform: XToBoolean });
+  /**
    * @zh_CN 浮动标签
    * @en_US Float label
    */

@@ -4,16 +4,20 @@
     (ngModelChange)="change($event)"
     [data]="data1()"
     [portalTemp]="customPortal1"
+    [outsidePointerClosed]="outsidePointerClosed()"
   ></x-select>
 
   <ng-template #customPortal1 let-data="$data" let-close="$close" let-nodeClick="$nodeClick">
     <div class="portal-temp-list">
+      <x-button type="primary" (click)="showPortal1()">弹框</x-button>
       @for (item of data; track item.id) {
         <div class="portal-temp-item" (click)="nodeClick(item)">{{ item.label }}</div>
       }
     </div>
   </ng-template>
 </div>
+
+<ng-template #dialogTemp>弹框信息</ng-template>
 
 <div class="row">
   <x-select
